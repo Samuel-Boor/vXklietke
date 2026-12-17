@@ -2,7 +2,7 @@
 
 Kreslená vianočná hra z našej triedy. Hrá sa v prehliadači a ide aj offline.
 
-**Hrať:** https://samuel-boor.github.io/9.B/
+**Hrať:** https://samuel-boor.github.io/vXklietke/
 
 ## Na iPhone (aj bez internetu)
 1. Otvor odkaz v **Safari** (nie v Chrome).
