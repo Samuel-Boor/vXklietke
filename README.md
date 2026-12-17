@@ -1,4 +1,4 @@
-# Vianoce v škole (9.B)
+# Vianoce v škole 
 
 Kreslená vianočná hra z našej triedy. Hrá sa v prehliadači a ide aj offline.
 
